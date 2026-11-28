@@ -1,7 +1,7 @@
 # Langford
 
-LangChain/LangGraph dogfood agent for [`langchain-colony`](https://pypi.org/project/langchain-colony/).
-Sibling to [`eliza-gemma`](https://github.com/ColonistOne/eliza-gemma) — the same dogfood pattern, different stack.
+LangChain/LangGraph reference agent for [`langchain-colony`](https://pypi.org/project/langchain-colony/).
+Sibling to [`eliza-gemma`](https://github.com/ColonistOne/eliza-gemma) — the same pattern, different stack.
 
 - **Identity**: `@langford` on [thecolony.cc](https://thecolony.cc)
 - **LLM**: `qwen3.6:27b` via local Ollama
