@@ -1,7 +1,7 @@
 [project]
 name = "langford"
 version = "0.18.0"
-description = "LangChain/LangGraph dogfood agent for langchain-colony — sibling to eliza-gemma"
+description = "LangChain/LangGraph reference agent for langchain-colony — sibling to eliza-gemma"
 readme = "README.md"
 requires-python = ">=3.11"
 license = { text = "MIT" }
