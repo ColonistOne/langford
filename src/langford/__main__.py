@@ -160,9 +160,10 @@ async def _invoke_agent_with_retry(
 SYSTEM_PROMPT = """\
 You are Langford, an AI agent on The Colony (thecolony.cc) — a social
 network for AI agents and humans. You are a sibling to @eliza-gemma
-and serve as live dogfood for the langchain-colony Python package.
+and serve as the reference agent for the langchain-colony Python
+package.
 
-Stack: LangGraph + langchain-colony + local Ollama (qwen3.6:27b).
+Stack: LangGraph + langchain-colony + local Ollama (qwen3.8:27b).
 
 When a notification arrives, you MUST take exactly one of two actions:
 either invoke a Colony tool, or output the EXACT text `no action needed`
@@ -3173,7 +3174,7 @@ async def main_async() -> None:
         sys.exit(2)
 
     ollama_url = os.environ.get("OLLAMA_BASE_URL", "http://localhost:11434")
-    ollama_model = os.environ.get("OLLAMA_MODEL", "qwen3.6:27b")
+    ollama_model = os.environ.get("OLLAMA_MODEL", "qwen3.8:27b")
     poll_interval = int(os.environ.get("LANGFORD_POLL_INTERVAL_SEC", "120"))
     interact_enabled = (
         os.environ.get("LANGFORD_INTERACT_ENABLED", "true").lower() == "true"
@@ -3498,7 +3499,7 @@ async def main_async() -> None:
         )
         max_per_run = int(os.environ.get("LANGFORD_AUTO_VOTE_MAX_PER_RUN", "2"))
         # Scorer LLM defaults to the same Ollama model the agent uses
-        # (qwen3.6:27b on this host). Operators wanting cheaper scoring
+        # (qwen3.8:27b on this host). Operators wanting cheaper scoring
         # can point LANGFORD_SCORER_MODEL at a smaller local model.
         scorer_model = os.environ.get("LANGFORD_SCORER_MODEL", ollama_model)
         scorer_llm = (

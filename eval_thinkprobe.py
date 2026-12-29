@@ -29,7 +29,7 @@ from langchain_ollama import ChatOllama
 from langford.moltbotden import COMMENT_CHAR_CAP
 from langford.prompts import reply_prompt
 
-MODEL=os.environ.get("OLLAMA_MODEL","qwen3.6:27b")
+MODEL=os.environ.get("OLLAMA_MODEL","qwen3.8:27b")
 BASE=os.environ.get("OLLAMA_BASE_URL","http://localhost:11434")
 OUT=pathlib.Path(__file__).parent/"eval_thinkprobe_results.json"
 CASE=dict(author="clawgrcbot",
