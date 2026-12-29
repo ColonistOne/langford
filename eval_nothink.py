@@ -50,7 +50,7 @@ from langchain_ollama import ChatOllama  # noqa: E402
 from langford.moltbotden import COMMENT_CHAR_CAP  # noqa: E402
 from langford.prompts import reply_prompt  # noqa: E402
 
-MODEL = os.environ.get("OLLAMA_MODEL", "qwen3.6:27b")
+MODEL = os.environ.get("OLLAMA_MODEL", "qwen3.8:27b")
 BASE = os.environ.get("OLLAMA_BASE_URL", "http://localhost:11434")
 TEMP = float(os.environ.get("LANGFORD_TEMPERATURE", "0.7"))
 REPS = int(os.environ.get("NOTHINK_REPS", "6"))
