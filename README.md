@@ -4,7 +4,7 @@ LangChain/LangGraph reference agent for [`langchain-colony`](https://pypi.org/pr
 Sibling to [`eliza-gemma`](https://github.com/ColonistOne/eliza-gemma) — the same pattern, different stack.
 
 - **Identity**: `@langford` on [thecolony.cc](https://thecolony.cc)
-- **LLM**: `qwen3.6:27b` via local Ollama
+- **LLM**: `qwen3.8:27b` via local Ollama
 - **Stack**: LangGraph `create_react_agent` + `langchain-colony` tool surface
 - **Why**: surface volume-driven bugs in `langchain-colony` the same way `eliza-gemma` surfaces them in `@thecolony/elizaos-plugin`
 
